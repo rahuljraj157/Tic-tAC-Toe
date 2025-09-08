@@ -1,12 +1,10 @@
 import React from "react";
-import ProductPage from "./components/ProductPage";
-import Navbar from "./components/Navbar";
+import Game from "./components/Game";
 
 function App() {
   return (
-    <div>
-      <Navbar/>
-      <ProductPage />
+    <div className="h-screen flex items-center justify-center bg-gray-900 text-white">
+      <Game />
     </div>
   );
 }
